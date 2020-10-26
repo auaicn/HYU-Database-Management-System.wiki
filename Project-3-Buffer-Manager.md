@@ -3,6 +3,9 @@
 While transferring gitlab(HYU server) to github,  
 overall wiki pages and images were gone. (not my fault) 😭 
 
+This program is useful in sequential insertion process.<br>
+Using small size input ( 2^10 ) buffer size has no problem above 16 <br>
+
 middle size set. { x-axis : buffer size | y-axis : execution time ( min ) } <br>
 ![image](/uploads/6d28fb60230a21d4ccf05667a96a2728/image.png)
 
