@@ -1,7 +1,7 @@
 ### Result Screens  
 
 While transferring gitlab(HYU server) to github,  
-overall wiki pages and images were gone. (not my fault) 😭 
+overall wiki pages and images were gone. (not my fault) 😭 [check here...](http://cs.hanyang.ac.kr/board/info_board.php?ptype=view&idx=29010&page=1&code=notice&searchopt=subject&searchkey=git)  
 
 This program is useful in sequential insertion process.<br>
 Using small size input ( 2^10 ) buffer size has no problem above 16 <br>
